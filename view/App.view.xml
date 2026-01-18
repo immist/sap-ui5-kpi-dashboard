@@ -1,0 +1,26 @@
+<mvc:View
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:f="sap.f">
+  <App id="appRoot">
+    <pages>
+      <f:DynamicPage id="dynPage" headerExpanded="true">
+        <f:title>
+          <f:DynamicPageTitle>
+            <f:heading>
+              <Title text="Executive KPI Dashboard (Fiori/UI5)" level="H1"/>
+            </f:heading>
+            <f:expandedContent>
+              <Toolbar>
+                <Title text="Insight-first data visualization aligned with Fiori standards" level="H5"/>
+              </Toolbar>
+            </f:expandedContent>
+          </f:DynamicPageTitle>
+        </f:title>
+        <f:content>
+          <mvc:XMLView viewName="kpidemo.view.Overview"/>
+        </f:content>
+      </f:DynamicPage>
+    </pages>
+  </App>
+</mvc:View>

@@ -1,0 +1,183 @@
+{
+  "kpis": {
+    "revenueYTD": 1284000,
+    "marginPct": 17.2,
+    "marginYoY": -3.4,
+    "costYoY": 12.8,
+    "forecastDelta": -2.1
+  },
+  "filters": {
+    "region": "ALL",
+    "product": "ALL"
+  },
+  "monthly": [
+    {
+      "month": "Feb",
+      "revenue": 98000,
+      "marginPct": 20.1
+    },
+    {
+      "month": "Mar",
+      "revenue": 101000,
+      "marginPct": 19.8
+    },
+    {
+      "month": "Apr",
+      "revenue": 109000,
+      "marginPct": 19.2
+    },
+    {
+      "month": "May",
+      "revenue": 112000,
+      "marginPct": 18.6
+    },
+    {
+      "month": "Jun",
+      "revenue": 118000,
+      "marginPct": 18.0
+    },
+    {
+      "month": "Jul",
+      "revenue": 121000,
+      "marginPct": 17.6
+    },
+    {
+      "month": "Aug",
+      "revenue": 127000,
+      "marginPct": 17.1
+    },
+    {
+      "month": "Sep",
+      "revenue": 131000,
+      "marginPct": 16.7
+    },
+    {
+      "month": "Oct",
+      "revenue": 136000,
+      "marginPct": 16.4
+    },
+    {
+      "month": "Nov",
+      "revenue": 141000,
+      "marginPct": 16.2
+    },
+    {
+      "month": "Dec",
+      "revenue": 148000,
+      "marginPct": 15.9
+    },
+    {
+      "month": "Jan",
+      "revenue": 156000,
+      "marginPct": 15.6
+    }
+  ],
+  "costDrivers": [
+    {
+      "driver": "Logistics",
+      "cost": 382000
+    },
+    {
+      "driver": "Materials",
+      "cost": 341000
+    },
+    {
+      "driver": "Labor",
+      "cost": 226000
+    },
+    {
+      "driver": "Overhead",
+      "cost": 168000
+    }
+  ],
+  "drilldown": {
+    "series": [],
+    "table": []
+  },
+  "drilldownAllSegments": [
+    {
+      "region": "DACH",
+      "product": "A",
+      "revenue": 220000,
+      "cost": 178000,
+      "marginPct": 19.1
+    },
+    {
+      "region": "DACH",
+      "product": "B",
+      "revenue": 180000,
+      "cost": 149000,
+      "marginPct": 17.2
+    },
+    {
+      "region": "DACH",
+      "product": "C",
+      "revenue": 165000,
+      "cost": 135000,
+      "marginPct": 18.2
+    },
+    {
+      "region": "DACH",
+      "product": "D",
+      "revenue": 142000,
+      "cost": 117000,
+      "marginPct": 17.6
+    },
+    {
+      "region": "US",
+      "product": "A",
+      "revenue": 205000,
+      "cost": 165000,
+      "marginPct": 19.5
+    },
+    {
+      "region": "US",
+      "product": "B",
+      "revenue": 188000,
+      "cost": 156000,
+      "marginPct": 17.0
+    },
+    {
+      "region": "US",
+      "product": "C",
+      "revenue": 171000,
+      "cost": 141000,
+      "marginPct": 17.5
+    },
+    {
+      "region": "US",
+      "product": "D",
+      "revenue": 160000,
+      "cost": 134000,
+      "marginPct": 16.3
+    },
+    {
+      "region": "LATAM",
+      "product": "A",
+      "revenue": 143000,
+      "cost": 120000,
+      "marginPct": 16.1
+    },
+    {
+      "region": "LATAM",
+      "product": "B",
+      "revenue": 170000,
+      "cost": 149000,
+      "marginPct": 12.4
+    },
+    {
+      "region": "LATAM",
+      "product": "C",
+      "revenue": 152000,
+      "cost": 131000,
+      "marginPct": 13.8
+    },
+    {
+      "region": "LATAM",
+      "product": "D",
+      "revenue": 158000,
+      "cost": 136000,
+      "marginPct": 13.9
+    }
+  ]
+}

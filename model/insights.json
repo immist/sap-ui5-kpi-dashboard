@@ -1,0 +1,10 @@
+{
+  "primaryInsight": {
+    "type": "Warning",
+    "text": "Embedded insight: Margin decline is primarily driven by a cost spike in LATAM (logistics). Revenue up, contribution margin down \u2192 investigate carrier rates & last-mile costs."
+  },
+  "computedInsight": {
+    "type": "Information",
+    "text": "Select a filter to compute segment insight."
+  }
+}

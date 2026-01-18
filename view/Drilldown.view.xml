@@ -1,0 +1,94 @@
+<mvc:View
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:l="sap.ui.layout"
+  xmlns:viz="sap.viz.ui5.controls"
+  xmlns:viz.data="sap.viz.ui5.data"
+  xmlns:viz.feeds="sap.viz.ui5.controls.common.feeds"
+  xmlns:core="sap.ui.core"
+  controllerName="kpidemo.controller.Drilldown">
+
+  <l:VerticalLayout width="100%" class="sapUiSmallMargin">
+    <MessageStrip
+      text="Goal: identify root cause for margin decline → focus on region/product with cost spike."
+      type="Information"
+      showCloseButton="false"
+      class="sapUiSmallMarginBottom"/>
+
+    <HBox justifyContent="SpaceBetween" wrap="Wrap" class="sapUiSmallMarginBottom">
+      <VBox width="49%">
+        <Label text="Region"/>
+        <Select width="100%" selectedKey="{data>/filters/region}" change="onFilterChange">
+          <items>
+            <core:Item key="ALL" text="All"/>
+            <core:Item key="DACH" text="DACH"/>
+            <core:Item key="LATAM" text="LATAM"/>
+            <core:Item key="US" text="US"/>
+          </items>
+        </Select>
+      </VBox>
+
+      <VBox width="49%">
+        <Label text="Product"/>
+        <Select width="100%" selectedKey="{data>/filters/product}" change="onFilterChange">
+          <items>
+            <core:Item key="ALL" text="All"/>
+            <core:Item key="A" text="Product A"/>
+            <core:Item key="B" text="Product B"/>
+            <core:Item key="C" text="Product C"/>
+            <core:Item key="D" text="Product D"/>
+          </items>
+        </Select>
+      </VBox>
+    </HBox>
+
+    <Title text="Revenue vs Cost by Segment" level="H3" />
+    <viz:VizFrame id="vizBar" uiConfig="{applicationSet:'fiori'}" vizType="column" width="100%" height="320px" class="sapUiSmallMarginBottom">
+      <viz:dataset>
+        <viz.data:FlattenedDataset data="{data>/drilldown/series}">
+          <viz.data:dimensions>
+            <viz.data:DimensionDefinition name="Segment" value="{data>segment}" />
+          </viz.data:dimensions>
+          <viz.data:measures>
+            <viz.data:MeasureDefinition name="Revenue" value="{data>revenue}" />
+            <viz.data:MeasureDefinition name="Cost" value="{data>cost}" />
+          </viz.data:measures>
+        </viz.data:FlattenedDataset>
+      </viz:dataset>
+      <viz:feeds>
+        <viz.feeds:FeedItem uid="valueAxis" type="Measure" values="Revenue" />
+        <viz.feeds:FeedItem uid="valueAxis" type="Measure" values="Cost" />
+        <viz.feeds:FeedItem uid="categoryAxis" type="Dimension" values="Segment" />
+      </viz:feeds>
+    </viz:VizFrame>
+
+    <MessageStrip
+      text="{insights>/computedInsight/text}"
+      type="{insights>/computedInsight/type}"
+      showIcon="true"
+      showCloseButton="false"
+      class="sapUiSmallMarginBottom"/>
+
+    <Title text="Detail Table (sorted by Margin % ↓)" level="H3" />
+    <Table items="{data>/drilldown/table}">
+      <columns>
+        <Column><Text text="Region"/></Column>
+        <Column><Text text="Product"/></Column>
+        <Column hAlign="End"><Text text="Revenue"/></Column>
+        <Column hAlign="End"><Text text="Cost"/></Column>
+        <Column hAlign="End"><Text text="Margin %"/></Column>
+      </columns>
+      <items>
+        <ColumnListItem>
+          <cells>
+            <Text text="{data>region}"/>
+            <Text text="{data>product}"/>
+            <ObjectNumber number="{data>revenue}" unit="€"/>
+            <ObjectNumber number="{data>cost}" unit="€"/>
+            <ObjectNumber number="{data>marginPct}" unit="%"/>
+          </cells>
+        </ColumnListItem>
+      </items>
+    </Table>
+  </l:VerticalLayout>
+</mvc:View>

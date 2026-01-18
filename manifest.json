@@ -1,0 +1,45 @@
+{
+  "_version": "1.48.0",
+  "sap.app": {
+    "id": "kpidemo",
+    "type": "application",
+    "title": "Executive KPI Dashboard",
+    "applicationVersion": {
+      "version": "1.0.0"
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "sap-icon://business-objects-experience"
+    }
+  },
+  "sap.ui5": {
+    "dependencies": {
+      "minUI5Version": "1.108.0",
+      "libs": {
+        "sap.m": {},
+        "sap.f": {},
+        "sap.ui.core": {},
+        "sap.ui.layout": {},
+        "sap.viz": {}
+      }
+    },
+    "rootView": {
+      "viewName": "kpidemo.view.App",
+      "type": "XML",
+      "async": true,
+      "id": "app"
+    },
+    "models": {
+      "data": {
+        "type": "sap.ui.model.json.JSONModel",
+        "uri": "model/data.json"
+      },
+      "insights": {
+        "type": "sap.ui.model.json.JSONModel",
+        "uri": "model/insights.json"
+      }
+    }
+  }
+}
